@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h2>Konversi suhu</h2>
+        <p id="celcius">Suhu Celcius : </p>
+        <p class="kelvin">Suhu Kelvin : </p>
+        <p id="fahrenheit">Suhu Fahrenheit : </p>
+        <p id="reamur">Suhu Reamur : </p>
+    </div>
+
+    <script>
+        const celcius = 40;
+
+        const konversi = {
+            kelvin: celcius + 273.15,
+            fahrenheit: (celcius * 9 / 5) + 32,
+            reamur: celcius * 4 / 5
+        };
+
+        document.getElementById("celcius").textContent += celcius;
+        document.getElementsByClassName("kelvin")[0].textContent += konversi.kelvin;
+        document.getElementById("fahrenheit").textContent += konversi.fahrenheit;
+        document.getElementById("reamur").textContent += konversi.reamur;
+    </script>
+</body>
+</html>
